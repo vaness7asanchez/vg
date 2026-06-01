@@ -1,0 +1,65 @@
+div{
+    display: flex;
+    flex-direction: row;
+background-color: #e90505;
+border-radius: 2%;
+box-shadow: 5px 5px 5px #4905e9;
+padding: 2px;
+}
+h1{
+text-align: center;
+color: azure;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.imgtitulo{
+    padding: 10px ;
+}
+img{
+    width: 50%;
+}
+.titulo{
+    text-align: center;
+    padding-left: 35%;
+    padding-right: 35%;
+}
+
+
+.menu{
+    background-color: rgb(1, 1, 6);
+
+}
+
+.menu a{
+    text-decoration: none;
+    color: aqua;
+    display: block;
+    padding: 10px;
+    margin: 5px;
+}
+
+
+
+
+.menu ul{
+    list-style: none;
+}
+
+
+
+
+
+.menu{
+    position: relative;
+}
+
+
+
+.menu ul li a:hover{
+    background-color: #e90505;
+}
+body{
+    background-color: blue;
+    background-image: linear-gradient(BLUE,YELLOW,GREEN);
+    background-image: url(copa-mundial-2026.jpg);
+        background-size: 100%;
+}
